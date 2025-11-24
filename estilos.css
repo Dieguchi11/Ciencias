@@ -124,3 +124,9 @@ section {
     left: 120px;
     top: 3300px;
 }
+
+@media (max-width: 400px) {
+    .side-img {
+        display: none;
+    }
+}
